@@ -1,0 +1,41 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg,#ffdde1,#ee9ca7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    width:90%;
+    max-width:500px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+img{
+    width:100%;
+    border-radius:15px;
+    margin:20px 0;
+}
+
+button{
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    background:#ff4d6d;
+    color:white;
+}
+
+button:hover{
+    opacity:0.85;
+}
